@@ -1,1 +1,1 @@
-Welcome to the Essence wiki!
+Greetings, traveler! 🧙 
