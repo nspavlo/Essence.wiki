@@ -1,5 +1,3 @@
-# Folder structure for modules
-
 Example for a "Rockets" module that can preset "List" and "Details".
 ```
 Rockets
@@ -16,7 +14,6 @@ Rockets
   .RocketsFlowCoordinator
 ```
 
-# Folder structure
 Folder contents should be sorted by name by separating "Folders" and "Files":
 
 **Preferred**:
